@@ -1,6 +1,6 @@
 # Basics
 * [Home](https://github.com/ethereumclassic/wiki/wiki)
-* Ethereum Whitepaper
+* [Ethereum Classic White Paper](https://github.com/ethereumclassic/wiki/wiki/White-Paper)
 * Ethereum Introduction
 * Uses: DAOs and dapps
 * Getting Ether
