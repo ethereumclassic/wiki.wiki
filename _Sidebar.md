@@ -1,5 +1,5 @@
 # Basics
-* Home
+* [Home](https://github.com/ethereumclassic/wiki/wiki)
 * Ethereum Whitepaper
 * Ethereum Introduction
 * Uses: DAOs and dapps
