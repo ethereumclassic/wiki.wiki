@@ -1,47 +1,48 @@
-A Next-Generation Smart Contract and Decentralized Application Platform
-Documentation chat
+# A Next-Generation Smart Contract and Decentralized Application Platform
+# Documentation chat
 
-An introductory paper to Ethereum, introduced before launch, which is maintained.
+> An introductory paper to Ethereum, introduced before launch, which is maintained.
 
-Satoshi Nakamoto's development of Bitcoin in 2009 has often been hailed as a radical development in money and currency, being the first example of a digital asset which simultaneously has no backing or intrinsic value and no centralized issuer or controller. However, another - arguably more important - part of the Bitcoin experiment is the underlying blockchain technology as a tool of distributed consensus, and attention is rapidly starting to shift to this other aspect of Bitcoin. Commonly cited alternative applications of blockchain technology include using on-blockchain digital assets to represent custom currencies and financial instruments (colored coins), the ownership of an underlying physical device (smart property), non-fungible assets such as domain names (Namecoin), as well as more complex applications involving having digital assets being directly controlled by a piece of code implementing arbitrary rules (smart contracts) or even blockchain-based decentralized autonomous organizations (DAOs). What Ethereum intends to provide is a blockchain with a built-in fully fledged Turing-complete programming language that can be used to create "contracts" that can be used to encode arbitrary state transition functions, allowing users to create any of the systems described above, as well as many others that we have not yet imagined, simply by writing up the logic in a few lines of code.
+Satoshi Nakamoto's development of Bitcoin in 2009 has often been hailed as a radical development in money and currency, being the first example of a digital asset which simultaneously has no backing or [intrinsic value](http://bitcoinmagazine.com/8640/an-exploration-of-intrinsic-value-what-it-is-why-bitcoin-doesnt-have-it-and-why-bitcoin-does-have-it/) and no centralized issuer or controller. However, another - arguably more important - part of the Bitcoin experiment is the underlying blockchain technology as a tool of distributed consensus, and attention is rapidly starting to shift to this other aspect of Bitcoin. Commonly cited alternative applications of blockchain technology include using on-blockchain digital assets to represent custom currencies and financial instruments ([colored coins](https://docs.google.com/a/buterin.com/document/d/1AnkP_cVZTCMLIzw4DvsW6M8Q2JC0lIzrTLuoWu2z1BE/edit)), the ownership of an underlying physical device ([smart property](https://en.bitcoin.it/wiki/Smart_Property)), non-fungible assets such as domain names ([Namecoin](http://namecoin.org/)), as well as more complex applications involving having digital assets being directly controlled by a piece of code implementing arbitrary rules ([smart contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/idea.html)) or even blockchain-based decentralized autonomous organizations ([DAOs](http://bitcoinmagazine.com/7050/bootstrapping-a-decentralized-autonomous-corporation-part-i/)). What Ethereum intends to provide is a blockchain with a built-in fully fledged Turing-complete programming language that can be used to create "contracts" that can be used to encode arbitrary state transition functions, allowing users to create any of the systems described above, as well as many others that we have not yet imagined, simply by writing up the logic in a few lines of code.
 
-Contents
+**Contents**
 
-Introduction to Bitcoin and Existing Concepts
-History
-Bitcoin As A State Transition System
-Mining
-Merkle Trees
-Alternative Blockchain Applications
-Scripting
-Ethereum
-Philosophy
-Ethereum Accounts
-Messages and Transactions
-Messages
-Ethereum State Transition Function
-Code Execution
-Blockchain and Mining
-Applications
-Token Systems
-Financial derivatives and Stable-Value Currencies
-Identity and Reputation Systems
-Decentralized File Storage
-Decentralized Autonomous Organizations
-Further Applications
-Miscellanea And Concerns
-Modified GHOST Implementation
-Fees
-Computation And Turing-Completeness
-Currency And Issuance
-Mining Centralization
-Scalability
-Conclusion
-Notes and Further Reading
-Notes
-Further Reading
-Introduction to Bitcoin and Existing Concepts
-History
+* Introduction to Bitcoin and Existing Concepts
+* History
+* Bitcoin As A State Transition System
+* Mining
+* Merkle Trees
+* Alternative Blockchain Applications
+* Scripting
+* Ethereum
+* Philosophy
+* Ethereum Accounts
+* Messages and Transactions
+* Messages
+* Ethereum State Transition Function
+* Code Execution
+* Blockchain and Mining
+* Applications
+* Token Systems
+* Financial derivatives and Stable-Value Currencies
+* Identity and Reputation Systems
+* Decentralized File Storage
+* Decentralized Autonomous Organizations
+* Further Applications
+* Miscellanea And Concerns
+* Modified GHOST Implementation
+* Fees
+* Computation And Turing-Completeness
+* Currency And Issuance
+* Mining Centralization
+* Scalability
+* Conclusion
+* Notes and Further Reading
+* Notes
+* Further Reading
+
+# Introduction to Bitcoin and Existing Concepts
+## History
 The concept of decentralized digital currency, as well as alternative applications like property registries, has been around for decades. The anonymous e-cash protocols of the 1980s and the 1990s, mostly reliant on a cryptographic primitive known as Chaumian blinding, provided a currency with a high degree of privacy, but the protocols largely failed to gain traction because of their reliance on a centralized intermediary. In 1998, Wei Dai's b-money became the first proposal to introduce the idea of creating money through solving computational puzzles as well as decentralized consensus, but the proposal was scant on details as to how decentralized consensus could actually be implemented. In 2005, Hal Finney introduced a concept of reusable proofs of work, a system which uses ideas from b-money together with Adam Back's computationally difficult Hashcash puzzles to create a concept for a cryptocurrency, but once again fell short of the ideal by relying on trusted computing as a backend. In 2009, a decentralized currency was for the first time implemented in practice by Satoshi Nakamoto, combining established primitives for managing ownership through public key cryptography with a consensus algorithm for keeping track of who owns coins, known as "proof of work".
 
 The mechanism behind proof of work was a breakthrough in the space because it simultaneously solved two problems. First, it provided a simple and moderately effective consensus algorithm, allowing nodes in the network to collectively agree on a set of canonical updates to the state of the Bitcoin ledger. Second, it provided a mechanism for allowing free entry into the consensus process, solving the political problem of deciding who gets to influence the consensus, while simultaneously preventing sybil attacks. It does this by substituting a formal barrier to participation, such as the requirement to be registered as a unique entity on a particular list, with an economic barrier - the weight of a single node in the consensus voting process is directly proportional to the computing power that the node brings. Since then, an alternative approach has been proposed called proof of stake, calculating the weight of a node as being proportional to its currency holdings and not computational resources; the discussion of the relative merits of the two approaches is beyond the scope of this paper but it should be noted that both approaches can be used to serve as the backbone of a cryptocurrency.
