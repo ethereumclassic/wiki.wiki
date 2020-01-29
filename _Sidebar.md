@@ -1,0 +1,12 @@
+# Basics
+* Home
+* Ethereum Whitepaper
+* Ethereum Introduction
+* Uses: DAOs and dapps
+* Getting Ether
+* Releases
+* FAQs
+* Design Rationale
+* EVM intro: Ethereum Yellow Paper, Beige Paper and Py-EVM.
+* Wiki for (old) website (still a good introduction)
+* Glossary
