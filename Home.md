@@ -2,9 +2,9 @@
 
 >Ethereum Classic wiki covering all things related to Ethereum Classic
 
-This is the community maintained wiki covering all sorts of information on the next-generation peer-to-peer technology platform launched by the Ethereum Foundation, including Ethereum Classic, the generalized blockchain for smart contract development, as well as sister protocols like Whisper, the private low-level datagram communication platform, and Swarm, a distributed storage platform and content distribution service. See here for an introduction, and other pages in the sidebar.
+This is the community maintained wiki covering all sorts of information on the next-generation peer-to-peer technology platform launched by the Ethereum Foundation, including **Ethereum Classic**, *the generalized blockchain for smart contract development*, as well as sister protocols like [Whisper](https://github.com/ethereum/wiki/wiki/Whisper-pages), *the private low-level datagram communication platform*, and [Swarm](http://swarm-gateways.net/bzz:/theswarm.eth/), a distributed storage platform and content distribution service. See [here](https://github.com/ethereum/wiki/wiki/Ethereum-introduction) for an introduction, and other pages in the sidebar.
 
-### Contents
+**Contents**
 
 INSERT TOC HERE WHEN DONE
 
