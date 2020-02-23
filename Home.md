@@ -77,7 +77,7 @@ For getting started guides, see here
 
 ## Downloads
 
-See [here](https://github.com/ethereum/wiki/wiki/Clients).
+See [here](https://github.com/ethereumclassic/Awesome-ETC#ethereum-classic-network-clients).
 
 ## Status / Releases / Development timeline / Roadmap
 
