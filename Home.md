@@ -1,4 +1,4 @@
-# Welcome to the Ethereum Classic Wiki!
+# Welcome to the Ethereum Classic Wiki!   I   _D R A F T_
 
 >Ethereum Classic wiki covering all things related to Ethereum Classic
 
