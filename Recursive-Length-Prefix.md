@@ -1,5 +1,6 @@
 Recursive Length Prefix
 ================================================================================
+by Christian Seberino
 
 Serialization is the process of encoding data structures into byte sequences. It
 is also referred to as marshalling and pickling. Serialization is necessary when
