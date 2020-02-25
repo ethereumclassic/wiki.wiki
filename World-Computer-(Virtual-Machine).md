@@ -1,5 +1,6 @@
 World Computer (Virtual Machine)
 ================================================================================
+by Christian Seberino
 
 The world computer is a single virtual machine implemented by a worldwide
 network of computers.  Programs on the world computer are referred to as
