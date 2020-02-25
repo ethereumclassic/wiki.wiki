@@ -1,5 +1,6 @@
 World Database (Blockchain)
 ================================================================================
+by Christian Seberino
 
 The world database stores requests sent to the world computer.  These requests
 are referred to as *transactions*.  The transactions are collected into sets
