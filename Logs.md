@@ -1,5 +1,6 @@
 Logs
 ================================================================================
+by Christian Seberino
 
 For every transaction, the following information is logged:
 
