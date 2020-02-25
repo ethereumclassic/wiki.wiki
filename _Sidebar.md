@@ -1,4 +1,4 @@
-[**Introduction to ETC**](https://github.com/ethereumclassic/wiki/wiki/Introduction-to-ETC)
+[**ETC Introduction**](https://github.com/ethereumclassic/wiki/wiki/Introduction-to-ETC)
 
 [**World Computer**](https://github.com/ethereumclassic/wiki/wiki/World-Computer-(Virtual-Machine))
 - [Accounts](https://github.com/ethereumclassic/wiki/wiki/Accounts)
