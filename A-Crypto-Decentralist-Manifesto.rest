@@ -1,6 +1,6 @@
-A Crypto-Decentralist Manifesto By Bit Novosti
+A Crypto-Decentralist Manifesto
 ================================================================================
-by Christian Seberino
+By Bit Novosti
 
 Blockchains are going to rule the world, providing a mechanism for scaling
 social and economic cooperation to an unprecedented level — a truly global
