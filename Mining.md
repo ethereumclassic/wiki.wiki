@@ -1,5 +1,6 @@
 Mining
 ================================================================================
+by Christian Seberino
 
 Mining is the process of creating, validating, adding and distributing blocks.
 Computers, and their administrators, that perform this service are referred to
