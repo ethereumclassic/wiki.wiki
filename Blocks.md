@@ -1,5 +1,6 @@
 Blocks
 ================================================================================
+by Christian Seberino
 
 The ETC blockchain is composed of an array of blocks.  Blocks contain three
 categories of information: *computation*, *consensus* and *context*.  Blocks
