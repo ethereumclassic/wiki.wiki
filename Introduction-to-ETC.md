@@ -1,5 +1,6 @@
 Introduction
 ================================================================================
+by Christian Seberino
 
 Ethereum Classic (ETC) is the most exciting technology today.  It promises to
 upend governments, the financial industry, supply chain management and much
