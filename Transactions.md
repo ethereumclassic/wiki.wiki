@@ -1,5 +1,6 @@
 Transactions
 ================================================================================
+by Christian Seberino
 
 Transactions are requests sent to the ETC network from user accounts.
 Transactions can send funds, create new smart contracts, or, execute existing
