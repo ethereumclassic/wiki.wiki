@@ -1,5 +1,6 @@
 Clients
 ================================================================================
+by Christian Seberino
 
 To interact with the ETC world computer requires communicating with a computer
 on the ETC network.  It is relatively easy to set up a computer to become part
