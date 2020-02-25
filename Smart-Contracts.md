@@ -1,5 +1,6 @@
 Smart Contracts
 ================================================================================
+by Christian Seberino
 
 Smart contracts are autonomous software applications that manage agreements.
 Agreements may be trivial or extremely complex.  An alternative equivalent term
