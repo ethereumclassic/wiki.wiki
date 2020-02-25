@@ -1,5 +1,6 @@
 Root Hashes
 ================================================================================
+by Christian Seberino
 
 The Ethereum Classic (ETC) blockchain contains "root hashes" that help maintain
 the integrity of various components of the ETC system. I will describe these
