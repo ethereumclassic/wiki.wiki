@@ -1,3 +1,5 @@
+[Home](https://github.com/ethereumclassic/wiki/wiki)
+
 [**ETC Introduction**](https://github.com/ethereumclassic/wiki/wiki/Introduction-to-ETC)
 * [White Paper](https://github.com/ethereumclassic/wiki/wiki/White-Paper)
 
@@ -22,10 +24,3 @@
  - [A Crypto Decentralist Manifesto](https://github.com/ethereumclassic/wiki/wiki/A-Crypto-Decentralist-Manifesto)
  - [Declaration of Independence](https://github.com/ethereumclassic/wiki/wiki/The-Ethereum-Classic-Declaration-Of-Independence)
  - [Glossary](https://github.com/ethereumclassic/wiki/wiki/Glossary)
-
-
-
-Basics
-* [Home](https://github.com/ethereumclassic/wiki/wiki)
-* [Ethereum Classic White Paper](https://github.com/ethereumclassic/wiki/wiki/White-Paper)
-* [Ethereum Introduction](https://github.com/ethereumclassic/wiki/wiki/Ethereum-Introduction)
