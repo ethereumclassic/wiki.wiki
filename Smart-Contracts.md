@@ -1,8 +1,3 @@
-.. _ch_smart_contracts:
-
-Smart Contracts
-================================================================================
-
 Smart contracts are autonomous software applications that manage agreements.
 Agreements may be trivial or extremely complex.  An alternative equivalent term
 is software *agents*.  Consider vending machines.  They specify and enforce
