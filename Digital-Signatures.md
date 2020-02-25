@@ -1,3 +1,6 @@
+Digital Signatures
+================================================================================
+
 Ethereum Classic (ETC) digital signatures secure transactions. These involve
 elliptic curve cryptography and the Elliptic Curve Digital Signature Algorithm
 (ECDSA). I will describe ETC digital signatures without these topics using only
