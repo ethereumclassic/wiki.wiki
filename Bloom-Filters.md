@@ -1,5 +1,6 @@
 Bloom Filters
 ================================================================================
+by Christian Seberino
 
 Millions of people search the Internet, government databases, private databases
 and blockchains everyday for medical advice, financial updates, weather reports,
