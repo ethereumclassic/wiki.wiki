@@ -1,3 +1,5 @@
+by Christian Seberino
+
 51% attack
 	attacks against blockchain systems that are possible if attackers control over half of the mining resources
 
