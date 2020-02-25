@@ -1,5 +1,6 @@
 How Nodes Find Each Other
 ================================================================================
+by Christian Seberino
 
 Ethereum Classic (ETC) network nodes have accurate information about the network
 in spite of it being decentralized and constantly changing. I will describe how
