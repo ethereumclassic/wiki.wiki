@@ -1,13 +1,16 @@
 [**Introduction to ETC**](https://github.com/ethereumclassic/wiki/wiki/Introduction-to-ETC)
+
 [**World Computer**](https://github.com/ethereumclassic/wiki/wiki/World-Computer-(Virtual-Machine))
 - [Accounts](https://github.com/ethereumclassic/wiki/wiki/Accounts)
 - [Smart Contracts](https://github.com/ethereumclassic/wiki/wiki/Smart-Contracts)
 - [Clients](https://github.com/ethereumclassic/wiki/wiki/Clients)
+
 [**World Database**](https://github.com/ethereumclassic/wiki/wiki/World-Database-(Blockchain))
  - [Transactions](https://github.com/ethereumclassic/wiki/wiki/Transactions)
  - [Blocks](https://github.com/ethereumclassic/wiki/wiki/Blocks)
  - [Logs](https://github.com/ethereumclassic/wiki/wiki/Logs)
  - [Mining](https://github.com/ethereumclassic/wiki/wiki/Mining)
+
 **Appendices**
  - [Recursive Length Prefix](https://github.com/ethereumclassic/wiki/wiki/Recursive-Length-Prefix)
  - [Root Hashes](https://github.com/ethereumclassic/wiki/wiki/Root-Hashes)
