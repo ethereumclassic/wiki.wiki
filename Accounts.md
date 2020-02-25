@@ -1,5 +1,6 @@
 Accounts
 ================================================================================
+by Christian Seberino
 
 Accounts are associated with users and
 :ref:`smart contracts <ch_smart_contracts>`.   All accounts contain the
