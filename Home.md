@@ -1,4 +1,4 @@
-# Welcome to the Ethereum Classic Wiki!   I   _THE WHOLE WIKI HERE IS DRAFT ATM_
+# Ethereum Classic Wiki
 
 >Ethereum Classic wiki covering all things related to Ethereum Classic
 
@@ -10,7 +10,7 @@ INSERT TOC HERE WHEN DONE
 
 ## Issues and pull requests
 
-If you have a technical issue with a specific client, application or tool, e.g. those listed [here](https://github.com/ethereumclassic/Awesome-ETC), please open an issue in their repository's "ISSUES" category on the GutHub.
+If you have a technical issue with a specific client, application or tool, e.g. those listed [here](https://github.com/ethereumclassic/Awesome-ETC), please open an issue in their repository's "ISSUES" category on the GitHub.
 
 While having good documentation is certainly important to help onboard new people, including users and contributors of all kinds, there is a lot to do at the moment in terms of design and implementation, and editing documentation is something that seems best to be done when you are reading or learning about something, using something, building upon something, etc., not usually just for the sake of reading and editing for other users, although reviewing one's own writing is certainly a good practice.
 
